@@ -26,20 +26,14 @@ Tablero de Trello: https://trello.com/b/Khz7PUlx/bloomify
 
 ## Cómo ejecutarlo
 
-Se necesita tener instalado Java 21 o superior y PostgreSQL. Primero se copia el archivo `Ejecutable/config.properties.ejemplo` en la misma carpeta del .jar con el nombre `config.properties`, donde se pone la clave de PostgreSQL y el token de Trefle, ya que ese archivo no se sube al repositorio.
-
-Después se crea la base de datos una sola vez abriendo una terminal en esa carpeta:
-
-```
-java -cp Bloomify_v3.0.jar bloomify.InstalarBD
-```
-
-Por último se abre la aplicación con doble clic en el .jar o con:
+Se necesita tener instalado Java 21 o superior y PostgreSQL. Se descarga el .jar de la versión que se quiera revisar y se abre con doble clic o desde una terminal con:
 
 ```
 java -jar Bloomify_v3.0.jar
 ```
 
-Para la versión 1.0 se ejecuta `java -jar Bloomify_v1.0.jar` y el resultado sale en la consola, ya que todavía no tenía pantallas.
+La primera vez que se abre en una computadora aparece la pantalla "Conectar con la base de datos", donde se escribe la clave de PostgreSQL (el servidor, el puerto y el usuario ya vienen llenos con localhost, 5432 y postgres). Después se pulsa "Conectar y preparar la base", por lo que el programa crea la base bloomify con sus tablas y datos de prueba, y si la base ya existía se mantienen sus datos. Esos datos se guardan en la carpeta Bloomify del usuario, así que desde la segunda vez se abre directo el inicio de sesión. El token de Trefle es opcional, ya que solo se usa para importar especies nuevas en la enciclopedia.
 
-Cuentas de prueba que crea el instalador: `admin@bloomify.com` / `admin123` (administrador) y `geovanny@bloomify.com` / `usuario123` (usuario).
+Para la versión 1.0 se ejecuta `java -jar Bloomify_v1.0.jar` desde una terminal y el resultado sale en la consola, ya que todavía no tenía pantallas; esta versión sí necesita el archivo `config.properties` con el token de Trefle en la misma carpeta (ver `Ejecutable/config.properties.ejemplo`).
+
+Cuentas de prueba que crea el programa: `admin@bloomify.com` / `admin123` (administrador) y `geovanny@bloomify.com` / `usuario123` (usuario).
