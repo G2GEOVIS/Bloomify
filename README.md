@@ -34,6 +34,6 @@ java -jar Bloomify_v3.0.jar
 
 La primera vez que se abre en una computadora aparece la pantalla "Conectar con la base de datos", donde se escribe la clave de PostgreSQL (el servidor, el puerto y el usuario ya vienen llenos con localhost, 5432 y postgres). Después se pulsa "Conectar y preparar la base", por lo que el programa crea la base bloomify con sus tablas y datos de prueba, y si la base ya existía se mantienen sus datos. Esos datos se guardan en la carpeta Bloomify del usuario, así que desde la segunda vez se abre directo el inicio de sesión. El token de Trefle es opcional, ya que solo se usa para importar especies nuevas en la enciclopedia.
 
-Para la versión 1.0 se ejecuta `java -jar Bloomify_v1.0.jar` desde una terminal y el resultado sale en la consola, ya que todavía no tenía pantallas; esta versión sí necesita el archivo `config.properties` con el token de Trefle en la misma carpeta (ver `Ejecutable/config.properties.ejemplo`).
+Para la versión 1.0 se ejecuta `java -jar Bloomify_v1.0.jar` desde una terminal y el resultado sale en la consola, ya que todavía no tenía pantallas. Si no encuentra el token de Trefle lo pide ahí mismo y lo guarda para la próxima vez.
 
 Cuentas de prueba que crea el programa: `admin@bloomify.com` / `admin123` (administrador) y `geovanny@bloomify.com` / `usuario123` (usuario).
