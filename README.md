@@ -23,8 +23,6 @@ Tablero de Trello: https://trello.com/b/Khz7PUlx/bloomify
 | `Ejecutable/v2.0` | Ejecutable del Sprint 2 (05/12 – 10/12), donde ya está la aplicación con el inicio de sesión, el menú Archivo, Ver y Ayuda, Mis plantas, Mis sitios, el calendario de cuidados, el historial y la enciclopedia. |
 | `Ejecutable/v3.0` | Ejecutable del Sprint 3 (11/12 – 16/12) con las correcciones de la revisión: inicio de sesión en una ventana pequeña y sin menú, calendario para escoger las fechas, guías en cada pestaña y confirmación antes de eliminar. |
 | `Documentos_Scrum/sprint_1`, `sprint_2`, `sprint_3` | Documentos del Scrum de cada sprint (P01 a P06) en Word y PDF. |
-| `Documentos_Scrum/diagramas` | Diagrama conceptual de la base de datos en draw.io y en imagen. |
-| `Documentos_Scrum/evidencias` | Capturas de cada versión del programa. |
 
 ## Cómo ejecutarlo
 
