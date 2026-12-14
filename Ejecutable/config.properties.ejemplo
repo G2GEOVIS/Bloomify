@@ -1,0 +1,10 @@
+# Plantilla de configuracion de Bloomify (esta SI se sube a GitHub).
+# Cada integrante la copia como config.properties y llena sus datos.
+
+# Token de Trefle (cuenta gratis en https://trefle.io)
+trefle.token=PEGAR_AQUI_EL_TOKEN
+
+# Conexion a PostgreSQL
+db.url=jdbc:postgresql://localhost:5432/bloomify
+db.usuario=postgres
+db.clave=PEGAR_AQUI_LA_CLAVE
