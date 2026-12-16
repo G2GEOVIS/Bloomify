@@ -6,7 +6,7 @@
 # Token de Trefle (cuenta gratis en https://trefle.io)
 trefle.token=PEGAR_AQUI_EL_TOKEN
 
-# v4.0: conexion a ORACLE (servidor de la maquina virtual, puerto y servicio)
+# v3.0: conexion a ORACLE (servidor de la maquina virtual, puerto y servicio)
 db.url=jdbc:oracle:thin:@//192.168.100.20:1521/orcl
 db.usuario=BLOOMIFY
 db.clave=PEGAR_AQUI_LA_CLAVE
