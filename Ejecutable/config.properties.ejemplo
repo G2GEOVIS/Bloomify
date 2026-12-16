@@ -1,10 +1,12 @@
 # Plantilla de configuracion de Bloomify (esta SI se sube a GitHub).
 # Cada integrante la copia como config.properties y llena sus datos.
+# Si no existe, el programa pide los datos la primera vez y los guarda en
+# la carpeta Bloomify del usuario (C:\Users\<usuario>\Bloomify\config_oracle.properties).
 
 # Token de Trefle (cuenta gratis en https://trefle.io)
 trefle.token=PEGAR_AQUI_EL_TOKEN
 
-# Conexion a PostgreSQL
-db.url=jdbc:postgresql://localhost:5432/bloomify
-db.usuario=postgres
+# v4.0: conexion a ORACLE (servidor de la maquina virtual, puerto y servicio)
+db.url=jdbc:oracle:thin:@//192.168.100.20:1521/orcl
+db.usuario=BLOOMIFY
 db.clave=PEGAR_AQUI_LA_CLAVE
