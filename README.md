@@ -47,7 +47,7 @@ En la ventana principal está el menú **Accesibilidad**, donde se agranda o ach
 Se necesita tener instalado Java 21 o superior y PostgreSQL. Se descarga el .jar de la versión que se quiera revisar y se abre con doble clic o desde una terminal con:
 
 ```
-java -jar Bloomify_v3.0.jar
+java -jar Bloomify_v2.0.jar
 ```
 La primera vez que se abre en una computadora aparece la pantalla "Conectar con la base de datos", donde se escribe la clave de PostgreSQL (el servidor, el puerto y el usuario ya vienen llenos con localhost, 5432 y postgres). Después se pulsa "Conectar y preparar la base", por lo que el programa crea la base bloomify con sus tablas y datos de prueba, y si la base ya existía se mantienen sus datos. Esos datos se guardan en la carpeta Bloomify del usuario, así que desde la segunda vez se abre directo el inicio de sesión. El token de Trefle es opcional, ya que solo se usa para importar especies nuevas en la enciclopedia.
 
