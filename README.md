@@ -21,7 +21,7 @@ Tablero de Trello: https://trello.com/b/Khz7PUlx/bloomify
 |---|---|
 | `Ejecutable/v1.0` | Ejecutable del Sprint 1 (29/11 – 04/12). En esta versión solo se hizo el diseño, por lo que el .jar es la prueba de conexión con la API de Trefle que se ejecuta por consola. |
 | `Ejecutable/v2.0` | Ejecutable del Sprint 2 (05/12 – 10/12), donde ya está la aplicación con el inicio de sesión, el menú Archivo, Ver y Ayuda, Mis plantas, Mis sitios, el calendario de cuidados, el historial y la enciclopedia. |
-| `Ejecutable/v3.0` | Ejecutable del Sprint 3 (11/12 – 16/12) con las correcciones de la revisión: inicio de sesión en una ventana pequeña y sin menú, calendario para escoger las fechas, guías en cada pestaña y confirmación antes de eliminar. Además se agrega el menú Accesibilidad (tamaño de letra, alto contraste y lista de atajos del teclado) cada campo tiene un máximo de caracteres y todas las librerías del programa quedan juntas en la carpeta lib del proyecto. |
+| `Ejecutable/v3.0` | Ejecutable del Sprint 3 (11/12 – 16/12) con las correcciones de la revisión: inicio de sesión en una ventana pequeña y sin menú, calendario para escoger las fechas, guías en cada pestaña y confirmación antes de eliminar. Además se agrega el menú Accesibilidad (tamaño de letra, alto contraste y lista de atajos del teclado), cada campo tiene un máximo de caracteres, todas las librerías del programa quedan juntas en la carpeta lib del proyecto y la enciclopedia trae las plantas más comunes de casa y huerto, que se buscan escribiendo su nombre en Mis plantas. |
 | `Documentos_Scrum/sprint_1`, `sprint_2`, `sprint_3` | Documentos del Scrum de cada sprint (P01 a P06) en Word y PDF. |
 
 ## Cómo ejecutarlo
@@ -35,6 +35,6 @@ La primera vez que se abre en una computadora aparece la pantalla "Conectar con 
 
 Para la versión 1.0 se ejecuta `java -jar Bloomify_v1.0.jar` desde una terminal y el resultado sale en la consola, ya que todavía no tenía pantallas. Si no encuentra el token de Trefle lo pide ahí mismo y lo guarda para la próxima vez.
 
-En la versión 3.0 está el menú **Accesibilidad**, donde se agranda o achica la letra (Ctrl + + y Ctrl + -), se activa el alto contraste (Ctrl + Mayús + C) y se ve la lista de atajos del teclado (F2); además los botones tienen atajos con Alt.
+En la versión 3.0 está el menú **Accesibilidad**, donde se agranda o achica la letra (Ctrl + + y Ctrl + -), se activa el alto contraste (Ctrl + Mayús + C) y se ve la lista de atajos del teclado (F2); además los botones tienen atajos con Alt. En Mis plantas se escribe parte del nombre de la planta (por ejemplo limón o tomate) para encontrarla, y si no se sabe cuál es se elige Otra planta (no sé cuál es).
 
 Cuentas de prueba que crea el programa: `admin@bloomify.com` / `admin123` (administrador) y `geovanny@bloomify.com` / `usuario123` (usuario).
